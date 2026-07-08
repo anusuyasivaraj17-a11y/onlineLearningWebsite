@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Course</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+
+    <h1>CSS Course</h1>
+
+    <div class="course-box">
+        <h2>📘 CSS Lessons</h2>
+        <p>Learn CSS step by step.</p>
+
+        <a href="css-lesson1.html"><button>Lesson 1</button></a>
+        <a href="css-lesson2.html"><button>Lesson 2</button></a>
+        <a href="css-lesson3.html"><button>Lesson 3</button></a>
+        <a href="css-lesson4.html"><button>Lesson 4</button></a>
+        <a href="css-lesson5.html"><button>Lesson 5</button></a>
+
+
+    <a href="css-quiz.html"><button>Take Quiz</button></a>
+
+    <a href="css-certificate.html"><button>View Certificate</button></a>
+
+    </div>
+
+    <div class="course-box">
+        <h2>📖 CSS Notes</h2>
+        <p>Read the CSS study notes.</p>
+
+        <a href="notes/css-notes.html">
+            <button>Open Notes</button>
+        </a>
+    </div>
+
+    <div class="course-box">
+        <h2>📝 CSS Quiz</h2>
+        <p>Test your CSS knowledge.</p>
+
+        <a href="quiz/css-quiz.html">
+            <button>Start Quiz</button>
+        </a>
+    </div>
+
+    <div class="course-box">
+        <h2>🏆 Marks</h2>
+        <p>Your Score: <span id="score">0</span>/10</p>
+    </div>
+
+</main>
+
+<script>
+let score = localStorage.getItem("cssScore");
+
+if (score !== null) {
+    document.getElementById("score").innerHTML = score;
+}
+</script>
+
+</body>
+</html>

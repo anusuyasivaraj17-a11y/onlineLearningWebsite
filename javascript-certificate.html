@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Course Certificate</title>
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f0f4ff;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .certificate{
+            width:900px;
+            background:white;
+            border:15px solid #1565ff;
+            border-radius:20px;
+            padding:50px;
+            text-align:center;
+            box-shadow:0 10px 25px rgba(0,0,0,.2);
+        }
+
+        h1{
+            color:#1565ff;
+            font-size:42px;
+            margin-bottom:10px;
+        }
+
+        h2{
+            color:#555;
+            margin-top:20px;
+        }
+
+        .student-name{
+            font-size:38px;
+            color:#000;
+            font-weight:bold;
+            margin:30px 0;
+            border-bottom:2px solid #1565ff;
+            display:inline-block;
+            padding:10px 40px;
+        }
+
+        .course-name{
+            color:#1565ff;
+            font-size:30px;
+            font-weight:bold;
+            margin:20px 0;
+        }
+
+        p{
+            font-size:20px;
+            color:#444;
+        }
+
+        .footer{
+            display:flex;
+            justify-content:space-between;
+            margin-top:60px;
+        }
+
+        .sign{
+            text-align:center;
+        }
+
+        .line{
+            width:220px;
+            border-top:2px solid #000;
+            margin-bottom:8px;
+        }
+
+        button{
+            margin-top:40px;
+            padding:12px 25px;
+            font-size:18px;
+            background:#1565ff;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#0d47a1;
+        }
+    </style>
+</head>
+<body>
+
+<div class="certificate">
+
+    <h1>CERTIFICATE OF COMPLETION</h1>
+
+    <h2>This certificate is proudly presented to</h2>
+
+    <div class="student-name" id="studentName">
+        Student Name
+    </div>
+
+    <p>For successfully completing the course</p>
+
+    <div class="course-name">
+        JavaScript Course
+    </div>
+
+    <p>
+        This certifies that the student has successfully completed all lessons
+        and passed the JavaScript course assessment.
+    </p>
+
+    <div class="footer">
+
+        <div class="sign">
+            <div class="line"></div>
+            <strong>Instructor</strong>
+        </div>
+
+        <div class="sign">
+            <div class="line"></div>
+            <strong>Date</strong>
+        </div>
+
+    </div>
+    <a href="javascript-certificate.html">
+    <button>View Certificate</button></a>
+
+    <button onclick="window.print()">Download / Print Certificate</button>
+
+</div>
+
+<script>
+    // Display the logged-in student's name if saved in localStorage
+    let student = localStorage.getItem("studentName");
+
+    if(student){
+        document.getElementById("studentName").innerHTML = student;
+    }
+</script>
+
+</body>
+</html>

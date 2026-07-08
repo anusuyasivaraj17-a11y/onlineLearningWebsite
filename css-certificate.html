@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Course Certificate</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#e5e5e5;
+    font-family:"Times New Roman", serif;
+    padding:30px;
+}
+
+.certificate{
+    width:1200px;
+    margin:auto;
+    background:white;
+    border:15px solid #083b74;
+    padding:70px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+h1{
+    color:#083b74;
+    font-size:62px;
+    margin-bottom:40px;
+}
+
+.subtitle{
+    font-size:34px;
+    color:#666;
+    margin-bottom:35px;
+}
+
+.student-name{
+    font-size:60px;
+    color:#d08a00;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+.course{
+    font-size:48px;
+    color:#083b74;
+    font-weight:bold;
+    margin:25px 0;
+}
+
+p{
+    font-size:22px;
+    margin:15px 0;
+}
+
+.score{
+    font-size:28px;
+    font-weight:bold;
+    color:#008000;
+    margin-top:20px;
+}
+
+.date{
+    font-size:22px;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    margin-top:120px;
+}
+
+.sign{
+    width:230px;
+    text-align:center;
+}
+
+.line{
+    border-top:2px solid black;
+    margin-bottom:10px;
+}
+
+button{
+    margin-top:50px;
+    padding:12px 35px;
+    background:#083b74;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#062b55;
+}
+
+@media print{
+
+button{
+display:none;
+}
+
+body{
+background:white;
+padding:0;
+}
+
+.certificate{
+box-shadow:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="certificate">
+
+<h1>CERTIFICATE OF COMPLETION</h1>
+
+<div class="subtitle">
+This certificate is proudly presented to
+</div>
+
+<div class="student-name" id="studentName">
+Student Name
+</div>
+
+<p>
+For successfully completing the course
+</p>
+
+<div class="course">
+CSS Course
+</div>
+
+<p>
+This certificate is awarded in recognition of the successful completion of the CSS Course and the final assessment.
+</p>
+
+<div class="score">
+Quiz Score :
+<span id="score">0</span>/50
+</div>
+
+<div class="date">
+Date :
+<span id="date"></span>
+</div>
+
+<div class="bottom">
+
+<div class="sign">
+<div class="line"></div>
+Instructor
+</div>
+
+<div class="sign">
+<div class="line"></div>
+Director
+</div>
+
+</div>
+
+<button onclick="window.print()">
+Print Certificate
+</button>
+
+</div>
+
+<script>
+
+// Student Name
+let student = localStorage.getItem("studentName");
+
+if(student){
+    document.getElementById("studentName").innerHTML = student;
+}else{
+    document.getElementById("studentName").innerHTML = "Student Name";
+}
+
+// CSS Quiz Score
+let score = localStorage.getItem("cssScore");
+
+if(score){
+    document.getElementById("score").innerHTML = score;
+}else{
+    document.getElementById("score").innerHTML = "0";
+}
+
+// Today's Date
+document.getElementById("date").innerHTML =
+new Date().toLocaleDateString();
+
+</script>
+
+</body>
+</html>

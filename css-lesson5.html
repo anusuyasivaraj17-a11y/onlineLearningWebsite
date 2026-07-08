@@ -1,0 +1,547 @@
+<hr>
+
+<h2>1. Pseudo Classes</h2>
+
+<p>
+A <b>Pseudo Class</b> is used to define the special state of an HTML element, such as when a user hovers over a button or clicks a link.
+</p>
+
+<h3>Common Pseudo Classes</h3>
+
+<ul>
+<li>:hover</li>
+<li>:active</li>
+<li>:focus</li>
+<li>:visited</li>
+<li>:first-child</li>
+</ul>
+
+<h3>Syntax</h3>
+
+<pre>
+selector:pseudo-class{
+    property:value;
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;button&gt;Click Me&lt;/button&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+button{
+    background-color:blue;
+    color:white;
+    padding:10px 20px;
+}
+
+button:hover{
+    background-color:red;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The button is blue by default.</li>
+<li>When the mouse hovers over the button, it changes to red.</li>
+</ul>
+
+<hr>
+
+<h2>2. Pseudo Elements</h2>
+
+<p>
+A <b>Pseudo Element</b> styles a specific part of an HTML element.
+</p>
+
+<h3>Common Pseudo Elements</h3>
+
+<ul>
+<li>::before</li>
+<li>::after</li>
+<li>::first-letter</li>
+<li>::first-line</li>
+</ul>
+
+<h3>Syntax</h3>
+
+<pre>
+selector::pseudo-element{
+    property:value;
+}
+</pre>
+
+<h3>Example 1</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;h1&gt;CSS Course&lt;/h1&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+h1::before{
+    content:"★ ";
+    color:gold;
+}
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+p::first-letter{
+    font-size:35px;
+    color:red;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>A gold star appears before the heading.</li>
+<li>The first letter of the paragraph becomes larger and red.</li>
+</ul>
+
+<hr>
+
+<h2>3. CSS Transitions</h2>
+
+<p>
+A <b>CSS Transition</b> creates a smooth change between two styles over a specified duration.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+selector{
+    transition:property duration;
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;button&gt;Hover Me&lt;/button&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+button{
+    background-color:green;
+    color:white;
+    padding:12px 20px;
+    transition:background-color 0.5s;
+}
+
+button:hover{
+    background-color:orange;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The button changes from green to orange smoothly in 0.5 seconds.</li>
+</ul>
+
+<hr>
+
+<h2>4. CSS Transform</h2>
+
+<p>
+The <b>transform</b> property changes the position, size, or rotation of an element.
+</p>
+
+<h3>Common Transform Functions</h3>
+
+<ul>
+<li>translate()</li>
+<li>rotate()</li>
+<li>scale()</li>
+<li>skew()</li>
+</ul>
+
+<h3>Example 1</h3>
+
+<pre>
+img:hover{
+    transform:rotate(20deg);
+}
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+div:hover{
+    transform:scale(1.2);
+}
+</pre>
+
+<h3>Example 3</h3>
+
+<pre>
+.box{
+    transform:translate(50px,20px);
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The image rotates when hovered.</li>
+<li>The div becomes 20% larger.</li>
+<li>The box moves 50px to the right and 20px down.</li>
+</ul>
+
+<hr>
+
+<h2>5. CSS Animations</h2>
+
+<p>
+CSS Animations allow elements to move or change styles automatically using <b>@keyframes</b>.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+@keyframes animationName{
+
+from{
+    property:value;
+}
+
+to{
+    property:value;
+}
+
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;div class="box"&gt;&lt;/div&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+.box{
+    width:100px;
+    height:100px;
+    background-color:blue;
+    animation:moveBox 3s infinite;
+}
+
+@keyframes moveBox{
+
+from{
+    margin-left:0;
+}
+
+to{
+    margin-left:300px;
+}
+
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>A blue box continuously moves from left to right.</li>
+<li>The animation repeats forever because of the <b>infinite</b> value.</li>
+</ul>
+
+<hr>
+
+<h2>Topics Covered</h2>
+
+<ul>
+<li>Pseudo Classes</li>
+<li>Pseudo Elements</li>
+<li>CSS Transitions</li>
+<li>CSS Transform</li>
+<li>CSS Animations</li>
+</ul>
+<hr>
+
+<h2>6. Media Queries</h2>
+
+<p>
+<b>Media Queries</b> allow a webpage to adjust its layout and styles for different screen sizes, making websites responsive on desktops, tablets, and mobile devices.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+@media(max-width:768px){
+
+    selector{
+        property:value;
+    }
+
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>CSS</b>
+
+<pre>
+@media(max-width:768px){
+
+body{
+    background-color:lightblue;
+}
+
+h1{
+    font-size:28px;
+}
+
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>When the screen width is 768px or less, the background changes to light blue.</li>
+<li>The heading size becomes smaller on mobile devices.</li>
+</ul>
+
+<hr>
+
+<h2>7. CSS Variables</h2>
+
+<p>
+<b>CSS Variables</b> store reusable values such as colors, font sizes, and spacing. They help keep CSS organized and easier to maintain.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+:root{
+    --main-color:blue;
+}
+
+selector{
+    color:var(--main-color);
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>CSS</b>
+
+<pre>
+:root{
+    --primary:#0d6efd;
+}
+
+h1{
+    color:var(--primary);
+}
+
+button{
+    background:var(--primary);
+    color:white;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The heading and button use the same reusable color.</li>
+<li>Changing the variable automatically updates all elements using it.</li>
+</ul>
+
+<hr>
+
+<h2>8. Shadows (Box Shadow &amp; Text Shadow)</h2>
+
+<p>
+CSS shadows add depth and improve the appearance of text and elements.
+</p>
+
+<h3>Box Shadow Example</h3>
+
+<pre>
+div{
+    width:200px;
+    padding:20px;
+    background:white;
+    box-shadow:5px 5px 10px gray;
+}
+</pre>
+
+<h3>Text Shadow Example</h3>
+
+<pre>
+h1{
+    text-shadow:2px 2px 5px gray;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The div displays a shadow around its border.</li>
+<li>The heading text has a soft shadow effect.</li>
+</ul>
+
+<hr>
+
+<h2>9. Navigation Bar Design</h2>
+
+<p>
+A <b>Navigation Bar</b> helps users move between different pages of a website.
+</p>
+
+<h3>HTML</h3>
+
+<pre>
+&lt;nav&gt;
+    &lt;a href="#"&gt;Home&lt;/a&gt;
+    &lt;a href="#"&gt;About&lt;/a&gt;
+    &lt;a href="#"&gt;Services&lt;/a&gt;
+    &lt;a href="#"&gt;Contact&lt;/a&gt;
+&lt;/nav&gt;
+</pre>
+
+<h3>CSS</h3>
+
+<pre>
+nav{
+    background:#0d6efd;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>A horizontal blue navigation bar appears.</li>
+<li>Menu links turn yellow when hovered.</li>
+</ul>
+
+<hr>
+
+<h2>10. Mini Project – Responsive Landing Page</h2>
+
+<p>
+This mini project combines HTML and CSS concepts to create a simple responsive landing page.
+</p>
+
+<h3>HTML</h3>
+
+<pre>
+&lt;header&gt;
+    &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+    &lt;p&gt;Learn HTML and CSS Easily&lt;/p&gt;
+    &lt;button&gt;Get Started&lt;/button&gt;
+&lt;/header&gt;
+</pre>
+
+<h3>CSS</h3>
+
+<pre>
+header{
+    background:linear-gradient(to right,#0d6efd,#00b4d8);
+    color:white;
+    text-align:center;
+    padding:60px;
+}
+
+button{
+    padding:12px 25px;
+    background:white;
+    color:#0d6efd;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#f1f1f1;
+}
+
+@media(max-width:768px){
+
+header{
+    padding:30px;
+}
+
+h1{
+    font-size:28px;
+}
+
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>A colorful landing page header is displayed.</li>
+<li>The button changes appearance when hovered.</li>
+<li>The layout automatically adjusts for mobile screens.</li>
+</ul>
+
+<hr>
+
+<h2>Practice Exercise</h2>
+
+<ol>
+<li>Create a media query that changes the background color on mobile devices.</li>
+<li>Create and use a CSS variable for the primary color.</li>
+<li>Add a box shadow to a div.</li>
+<li>Add a text shadow to a heading.</li>
+<li>Create a navigation bar with four links.</li>
+<li>Add hover effects to the navigation links.</li>
+<li>Create a responsive header section.</li>
+<li>Add a button with hover effects.</li>
+<li>Use a linear gradient as the page background.</li>
+<li>Build a simple responsive landing page using the concepts learned.</li>
+</ol>
+
+<hr>
+
+<h2>Lesson 5 Summary</h2>
+
+<ul>
+<li><b>Media Queries</b> make websites responsive.</li>
+<li><b>CSS Variables</b> store reusable values.</li>
+<li><b>Box Shadow</b> adds depth to elements.</li>
+<li><b>Text Shadow</b> enhances text appearance.</li>
+<li><b>Navigation Bars</b> help users navigate a website.</li>
+<li><b>Responsive Landing Pages</b> combine multiple CSS concepts into a real project.</li>
+<li><b>Pseudo Classes</b> style elements based on user interaction.</li>
+<li><b>Pseudo Elements</b> style specific parts of elements.</li>
+<li><b>Transitions</b> create smooth style changes.</li>
+<li><b>Transforms</b> and <b>Animations</b> make webpages more interactive.</li>
+</ul>
+
+<a href="css-quiz.html" class="next-btn">Start CSS Quiz →</a>

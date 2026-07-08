@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 5 - DOM in JavaScript</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f4f4;
+    line-height:1.6;
+}
+
+header{
+    background:#f7df1e;
+    padding:20px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#222;
+}
+
+pre{
+    background:#1e1e1e;
+    color:#fff;
+    padding:15px;
+    overflow-x:auto;
+    border-radius:8px;
+}
+
+.output{
+    background:#e8f5e9;
+    border-left:5px solid green;
+    padding:10px;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+📘 Lesson 5: DOM (Document Object Model) in JavaScript
+</header>
+
+<div class="container">
+
+<!-- 1 -->
+<div class="card">
+<h2>1. What is DOM?</h2>
+<p>The DOM (Document Object Model) is a way JavaScript interacts with HTML elements.</p>
+
+<pre>
+<h1>Hello</h1>
+<p>Welcome</p>
+</pre>
+
+</div>
+
+<!-- 2 -->
+<div class="card">
+<h2>2. Why DOM is Important</h2>
+<ul>
+<li>Change HTML content</li>
+<li>Change CSS styles</li>
+<li>Add/remove elements</li>
+<li>Make pages interactive</li>
+</ul>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<h2>3. Structure of DOM</h2>
+<pre>
+Document
+ └── html
+      ├── head
+      └── body
+           ├── h1
+           └── p
+</pre>
+</div>
+
+<!-- 4 -->
+<div class="card">
+<h2>4. getElementById</h2>
+
+<pre>
+document.getElementById("title");
+document.getElementById("title").innerHTML = "Welcome";
+</pre>
+
+</div>
+
+<!-- 5 -->
+<div class="card">
+<h2>5. querySelector</h2>
+
+<pre>
+document.querySelector(".text");
+document.querySelector(".text").innerHTML = "Changed Text";
+</pre>
+
+</div>
+
+<!-- 6 -->
+<div class="card">
+<h2>6. innerHTML</h2>
+
+<pre>
+document.getElementById("demo").innerHTML = "<i>Hello World</i>";
+</pre>
+
+</div>
+
+<!-- 7 -->
+<div class="card">
+<h2>7. innerText</h2>
+
+<pre>
+document.getElementById("demo").innerText = "Hello World";
+</pre>
+
+</div>
+
+<!-- 8 -->
+<div class="card">
+<h2>8. Changing CSS Styles</h2>
+
+<pre>
+document.getElementById("title").style.color = "red";
+document.getElementById("title").style.fontSize = "30px";
+</pre>
+
+</div>
+
+<!-- 9 -->
+<div class="card">
+<h2>9. Events (onclick, onmouseover)</h2>
+
+<pre>
+<button onclick="changeText()">Click Me</button>
+
+<script>
+function changeText(){
+    document.getElementById("demo").innerText = "Button Clicked!";
+}
+</script>
+</pre>
+
+</div>
+
+<!-- 10 -->
+<div class="card">
+<h2>10. Practical Examples</h2>
+
+<h3>Change Text</h3>
+<pre>
+function change(){
+    document.getElementById("text").innerText = "Welcome";
+}
+</pre>
+
+<h3>Change Background</h3>
+<pre>
+document.body.style.backgroundColor = "yellow";
+</pre>
+
+<h3>Counter App</h3>
+<pre>
+let count = 0;
+
+function increase(){
+    count++;
+    document.getElementById("count").innerText = count;
+}
+</pre>
+
+</div>
+
+</div>
+
+</body>
+</html>

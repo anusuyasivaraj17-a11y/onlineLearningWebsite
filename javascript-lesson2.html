@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Lesson 2 - Variables and Data Types</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:#1565ff;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+.lesson{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.lesson h2{
+    color:#1565ff;
+    margin-bottom:15px;
+}
+
+.lesson h3{
+    margin-top:15px;
+    color:#222;
+}
+
+pre{
+    background:#272822;
+    color:#fff;
+    padding:15px;
+    border-radius:8px;
+    overflow:auto;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+code{
+    color:#00ff99;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+table th{
+    background:#1565ff;
+    color:white;
+}
+
+.summary{
+    background:#e8f0ff;
+    border-left:6px solid #1565ff;
+    padding:20px;
+}
+
+.buttons{
+    text-align:center;
+    margin:40px 0;
+}
+
+button{
+    background:#1565ff;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+    margin:10px;
+}
+
+button:hover{
+    background:#0d47a1;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>JavaScript Lesson 2</h1>
+    <h2>Variables and Data Types</h2>
+</header>
+
+<div class="container">
+
+<div class="lesson">
+<h2>1. What is a Variable?</h2>
+
+<p>
+A <strong>variable</strong> is a container used to store data (values).
+Think of it as a box where you keep information.
+</p>
+
+<pre><code>
+let name = "Anu";
+</code></pre>
+
+<p><strong>Here:</strong></p>
+
+<ul>
+<li><b>name</b> → Variable</li>
+<li><b>"Anu"</b> → Stored Value</li>
+</ul>
+
+</div>
+
+<div class="lesson">
+
+<h2>2. How to Declare Variables</h2>
+
+<h3>Using var</h3>
+
+<pre><code>
+var age = 20;
+</code></pre>
+
+<h3>Using let</h3>
+
+<pre><code>
+let age = 20;
+</code></pre>
+
+<h3>Using const</h3>
+
+<pre><code>
+const pi = 3.14;
+</code></pre>
+
+<p><b>Use let</b> when the value can change.</p>
+
+<p><b>Use const</b> when the value should not change.</p>
+
+</div>
+
+<div class="lesson">
+
+<h2>3. Rules for Naming Variables</h2>
+
+<ul>
+<li>✔ Must start with a letter, _ or $</li>
+<li>✔ Cannot start with a number</li>
+<li>✔ No spaces allowed</li>
+<li>✔ JavaScript is case-sensitive</li>
+</ul>
+
+<h3>Valid</h3>
+
+<pre><code>
+let userName;
+let _age;
+let $price;
+</code></pre>
+
+<h3>Invalid</h3>
+
+<pre><code>
+let 1name;
+let user name;
+</code></pre>
+
+</div>
+
+<div class="lesson">
+
+<h2>4. What is a Data Type?</h2>
+
+<p>
+A <strong>data type</strong> tells JavaScript what kind of value is stored inside a variable.
+</p>
+
+<p>Examples:</p>
+
+<ul>
+<li>Number → 10</li>
+<li>String → "Hello"</li>
+<li>Boolean → true</li>
+</ul>
+
+</div>
+
+<div class="lesson">
+
+<h2>5. Types of Data Types</h2>
+
+<h3>String</h3>
+
+<pre><code>
+let name = "Anu";
+</code></pre>
+
+<h3>Number</h3>
+
+<pre><code>
+let age = 20;
+</code></pre>
+
+<h3>Boolean</h3>
+
+<pre><code>
+let isStudent = true;
+</code></pre>
+
+</div>
+
+<div class="lesson">
+
+<h2>6. Undefined and Null</h2>
+
+<h3>Undefined</h3>
+
+<pre><code>
+let x;
+console.log(x);
+</code></pre>
+
+<p>Output:</p>
+
+<pre><code>
+undefined
+</code></pre>
+
+<h3>Null</h3>
+
+<pre><code>
+let y = null;
+</code></pre>
+
+</div>
+
+<div class="lesson">
+
+<h2>7. Difference Between var, let and const</h2>
+
+<table>
+
+<tr>
+<th>Feature</th>
+<th>var</th>
+<th>let</th>
+<th>const</th>
+</tr>
+
+<tr>
+<td>Re-declare</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>Re-assign</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+
+<tr>
+<td>Scope</td>
+<td>Function</td>
+<td>Block</td>
+<td>Block</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="lesson">
+
+<h2>8. Example of Variables</h2>
+
+<pre><code>
+let name = "Anu";
+let age = 20;
+let city = "Thanjavur";
+
+console.log(name);
+console.log(age);
+console.log(city);
+</code></pre>
+
+</div>
+
+<div class="lesson">
+
+<h2>9. Dynamic Typing</h2>
+
+<p>
+JavaScript is dynamically typed. A variable can store different types of values.
+</p>
+
+<pre><code>
+let value = 10;
+
+value = "Hello";
+</code></pre>
+
+</div>
+
+<div class="lesson">
+
+<h2>10. Simple Program</h2>
+
+<pre><code>
+let name = "Anu";
+let age = 20;
+
+console.log("My name is " + name);
+console.log("My age is " + age);
+</code></pre>
+
+<h3>Output</h3>
+
+<pre><code>
+My name is Anu
+My age is 20
+</code></pre>
+
+</div>
+
+<div class="lesson summary">
+
+<h2>Lesson Summary</h2>
+
+<ul>
+<li>✔ What is a Variable</li>
+<li>✔ Variable Declaration</li>
+<li>✔ Variable Naming Rules</li>
+<li>✔ Data Types</li>
+<li>✔ String, Number and Boolean</li>
+<li>✔ Undefined and Null</li>
+<li>✔ Difference between var, let and const</li>
+<li>✔ Dynamic Typing</li>
+<li>✔ Simple JavaScript Programs</li>
+</ul>
+
+</div>
+
+<div class="buttons">
+
+<a href="javascript-lesson1.html">
+<button>⬅ Previous Lesson</button>
+</a>
+
+<a href="javascript-lesson3.html">
+<button>Next Lesson ➜</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

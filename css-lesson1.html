@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Lesson 1 - Introduction to CSS</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            margin:20px;
+            line-height:1.8;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color:#0d6efd;
+            text-align:center;
+        }
+
+        h2{
+            color:#333;
+            margin-top:30px;
+        }
+
+        h3{
+            color:#444;
+        }
+
+        pre{
+            background:#272822;
+            color:white;
+            padding:15px;
+            border-radius:5px;
+            overflow:auto;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+        }
+
+        table,th,td{
+            border:1px solid #ccc;
+        }
+
+        th{
+            background:#0d6efd;
+            color:white;
+            padding:10px;
+        }
+
+        td{
+            padding:10px;
+        }
+
+        ul{
+            margin-left:20px;
+        }
+
+        hr{
+            margin:30px 0;
+        }
+
+        .next-btn{
+            display:inline-block;
+            margin-top:30px;
+            padding:12px 25px;
+            background:#0d6efd;
+            color:white;
+            text-decoration:none;
+            border-radius:6px;
+        }
+
+        .next-btn:hover{
+            background:#084298;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Lesson 1: Introduction to CSS</h1>
+
+<hr>
+
+<h2>1. What is CSS?</h2>
+
+<p>
+<b>CSS (Cascading Style Sheets)</b> is a style sheet language used to design and format HTML web pages.
+It controls the appearance of elements such as colors, fonts, spacing, layouts, and animations.
+</p>
+
+<h3>Example</h3>
+
+<pre>
+&lt;p style="color: blue;"&gt;Welcome to CSS!&lt;/p&gt;
+</pre>
+
+<hr>
+
+<h2>2. Why CSS is Used</h2>
+
+<p>CSS helps make websites attractive and easy to use.</p>
+
+<h3>Advantages</h3>
+
+<ul>
+<li>Makes web pages beautiful.</li>
+<li>Separates design from HTML content.</li>
+<li>Saves development time.</li>
+<li>Creates responsive layouts.</li>
+<li>Improves user experience.</li>
+</ul>
+
+<hr>
+
+<h2>3. Types of CSS</h2>
+
+<h3>Inline CSS</h3>
+
+<p>CSS is written inside the HTML element.</p>
+
+<pre>
+&lt;h1 style="color:red;"&gt;Hello&lt;/h1&gt;
+</pre>
+
+<h3>Internal CSS</h3>
+
+<p>CSS is written inside the &lt;style&gt; tag.</p>
+
+<pre>
+&lt;head&gt;
+&lt;style&gt;
+h1{
+    color:blue;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+</pre>
+
+<h3>External CSS</h3>
+
+<p>CSS is stored in a separate file.</p>
+
+<b>HTML</b>
+
+<pre>
+&lt;link rel="stylesheet" href="style.css"&gt;
+</pre>
+
+<b>style.css</b>
+
+<pre>
+h1{
+    color:green;
+}
+</pre>
+
+<hr>
+
+<h2>4. CSS Syntax</h2>
+
+<p>CSS follows this structure:</p>
+
+<pre>
+selector{
+    property: value;
+}
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+h1{
+    color:blue;
+    font-size:40px;
+}
+</pre>
+
+<ul>
+<li><b>Selector</b> → Selects the HTML element.</li>
+<li><b>Property</b> → Defines what to change.</li>
+<li><b>Value</b> → Specifies the new style.</li>
+</ul>
+
+<hr>
+
+<h2>5. Selectors Overview</h2>
+
+<p>Selectors tell CSS which HTML elements to style.</p>
+
+<h3>Element Selector</h3>
+
+<pre>
+p{
+    color:red;
+}
+</pre>
+
+<h3>Class Selector</h3>
+
+<pre>
+.box{
+    background-color:yellow;
+}
+</pre>
+
+<pre>
+&lt;div class="box"&gt;Hello&lt;/div&gt;
+</pre>
+
+<h3>ID Selector</h3>
+
+<pre>
+#title{
+    color:green;
+}
+</pre>
+
+<pre>
+&lt;h1 id="title"&gt;Welcome&lt;/h1&gt;
+</pre>
+
+<hr>
+
+<h2>6. Linking an External CSS File</h2>
+
+<p>Connect an HTML file to a CSS file using the &lt;link&gt; tag.</p>
+
+<pre>
+&lt;head&gt;
+&lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+</pre>
+
+<p>Create a file named <b>style.css</b>.</p>
+
+<pre>
+body{
+    background-color:#f5f5f5;
+}
+</pre>
+
+<hr>
+
+<h2>7. Comments in CSS</h2>
+
+<p>Comments help explain your code.</p>
+
+<pre>
+/* This is a CSS comment */
+</pre>
+
+<p>Example</p>
+
+<pre>
+/* Heading Color */
+h1{
+    color:blue;
+}
+</pre>
+
+<hr>
+
+<h2>8. CSS Units</h2>
+
+<table>
+
+<tr>
+<th>Unit</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+
+<tr>
+<td>px</td>
+<td>Pixels</td>
+<td>font-size:20px;</td>
+</tr>
+
+<tr>
+<td>%</td>
+<td>Percentage</td>
+<td>width:50%;</td>
+</tr>
+
+<tr>
+<td>em</td>
+<td>Relative to parent</td>
+<td>font-size:2em;</td>
+</tr>
+
+<tr>
+<td>rem</td>
+<td>Relative to root element</td>
+<td>font-size:1.5rem;</td>
+</tr>
+
+</table>
+
+<h3>Example</h3>
+
+<pre>
+p{
+    font-size:18px;
+}
+
+.container{
+    width:80%;
+}
+</pre>
+
+<hr>
+
+<h2>9. CSS Best Practices</h2>
+
+<ul>
+<li>Use external CSS whenever possible.</li>
+<li>Keep your code properly indented.</li>
+<li>Use meaningful class names.</li>
+<li>Avoid repeating the same styles.</li>
+<li>Comment complex sections.</li>
+<li>Keep CSS files organized.</li>
+<li>Use responsive units when appropriate.</li>
+<li>Group similar styles together.</li>
+</ul>
+
+<hr>
+
+<h2>10. First CSS Program</h2>
+
+<h3>HTML</h3>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;My First CSS Page&lt;/title&gt;
+&lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;h1&gt;Welcome to CSS&lt;/h1&gt;
+
+&lt;p&gt;This is my first CSS program.&lt;/p&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h3>CSS (style.css)</h3>
+
+<pre>
+body{
+    background-color:lightblue;
+    font-family:Arial;
+}
+
+h1{
+    color:darkblue;
+    text-align:center;
+}
+
+p{
+    font-size:20px;
+    color:black;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>Light blue page background</li>
+<li>Dark blue centered heading</li>
+<li>Black paragraph with a font size of 20px</li>
+</ul>
+
+<hr>
+
+<h2>Lesson 1 Summary</h2>
+
+<ul>
+<li>CSS stands for <b>Cascading Style Sheets</b>.</li>
+<li>CSS is used to style HTML pages.</li>
+<li>There are three types of CSS: Inline, Internal, and External.</li>
+<li>CSS syntax uses selector, property, and value.</li>
+<li>Selectors target HTML elements.</li>
+<li>External CSS is the recommended method for most projects.</li>
+<li>CSS comments improve code readability.</li>
+<li>Common units include px, %, em, and rem.</li>
+<li>Following best practices makes CSS easier to maintain.</li>
+<li>A simple HTML page can be styled with an external CSS file.</li>
+</ul>
+
+<a href="css-lesson2.html" class="next-btn">Next Lesson →</a>
+
+</div>
+
+</body>
+</html>

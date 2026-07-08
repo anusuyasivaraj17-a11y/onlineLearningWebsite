@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Lesson 1 Quiz</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    margin:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#0d6efd;
+}
+
+.question{
+    margin-bottom:20px;
+}
+
+button{
+    background:#0d6efd;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#084298;
+}
+
+#result{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>CSS Lesson 1 Quiz</h1>
+
+<form id="quizForm">
+
+<div class="question">
+<p><b>1. What does CSS stand for?</b></p>
+<label><input type="radio" name="q1" value="0"> Computer Style Sheets</label><br>
+<label><input type="radio" name="q1" value="0"> Creative Style Sheets</label><br>
+<label><input type="radio" name="q1" value="1"> Cascading Style Sheets</label><br>
+<label><input type="radio" name="q1" value="0"> Color Style Sheets</label>
+</div>
+
+<div class="question">
+<p><b>2. Why is CSS used?</b></p>
+<label><input type="radio" name="q2" value="0"> To create databases</label><br>
+<label><input type="radio" name="q2" value="1"> To style HTML pages</label><br>
+<label><input type="radio" name="q2" value="0"> To store data</label><br>
+<label><input type="radio" name="q2" value="0"> To create servers</label>
+</div>
+
+<div class="question">
+<p><b>3. Which type of CSS is written inside an HTML element?</b></p>
+<label><input type="radio" name="q3" value="1"> Inline CSS</label><br>
+<label><input type="radio" name="q3" value="0"> Internal CSS</label><br>
+<label><input type="radio" name="q3" value="0"> External CSS</label><br>
+<label><input type="radio" name="q3" value="0"> Embedded CSS</label>
+</div>
+
+<div class="question">
+<p><b>4. Which tag is used for Internal CSS?</b></p>
+<label><input type="radio" name="q4" value="0">&lt;css&gt;</label><br>
+<label><input type="radio" name="q4" value="1">&lt;style&gt;</label><br>
+<label><input type="radio" name="q4" value="0">&lt;script&gt;</label><br>
+<label><input type="radio" name="q4" value="0">&lt;link&gt;</label>
+</div>
+
+<div class="question">
+<p><b>5. Which HTML tag links an external CSS file?</b></p>
+<label><input type="radio" name="q5" value="1">&lt;link&gt;</label><br>
+<label><input type="radio" name="q5" value="0">&lt;style&gt;</label><br>
+<label><input type="radio" name="q5" value="0">&lt;script&gt;</label><br>
+<label><input type="radio" name="q5" value="0">&lt;css&gt;</label>
+</div>
+
+<div class="question">
+<p><b>6. Which is the correct CSS syntax?</b></p>
+<label><input type="radio" name="q6" value="0">h1=color:red;</label><br>
+<label><input type="radio" name="q6" value="1">h1 { color:red; }</label><br>
+<label><input type="radio" name="q6" value="0">h1(color:red)</label><br>
+<label><input type="radio" name="q6" value="0">color=h1:red;</label>
+</div>
+
+<div class="question">
+<p><b>7. Which symbol is used for CSS comments?</b></p>
+<label><input type="radio" name="q7" value="0">// comment</label><br>
+<label><input type="radio" name="q7" value="0"># comment</label><br>
+<label><input type="radio" name="q7" value="1">/* comment */</label><br>
+<label><input type="radio" name="q7" value="0">&lt;!-- comment --&gt;</label>
+</div>
+
+<div class="question">
+<p><b>8. Which CSS unit is relative to the root element?</b></p>
+<label><input type="radio" name="q8" value="0">px</label><br>
+<label><input type="radio" name="q8" value="1">rem</label><br>
+<label><input type="radio" name="q8" value="0">%</label><br>
+<label><input type="radio" name="q8" value="0">cm</label>
+</div>
+
+<div class="question">
+<p><b>9. Which CSS unit represents pixels?</b></p>
+<label><input type="radio" name="q9" value="1">px</label><br>
+<label><input type="radio" name="q9" value="0">em</label><br>
+<label><input type="radio" name="q9" value="0">rem</label><br>
+<label><input type="radio" name="q9" value="0">%</label>
+</div>
+
+<div class="question">
+<p><b>10. Which CSS type is recommended for large websites?</b></p>
+<label><input type="radio" name="q10" value="0">Inline CSS</label><br>
+<label><input type="radio" name="q10" value="1">External CSS</label><br>
+<label><input type="radio" name="q10" value="0">Internal CSS</label><br>
+<label><input type="radio" name="q10" value="0">Embedded CSS</label>
+</div>
+<p><b>11. Which CSS property changes the text color?</b></p>
+<label><input type="radio" name="q11" value="1"> color</label><br>
+<label><input type="radio" name="q11" value="0"> background</label><br>
+<label><input type="radio" name="q11" value="0"> font</label><br>
+<label><input type="radio" name="q11" value="0"> text</label>
+</div>
+
+<!-- Question 12 -->
+<div class="question">
+<p><b>12. Which CSS property changes the background color?</b></p>
+<label><input type="radio" name="q12" value="0"> color</label><br>
+<label><input type="radio" name="q12" value="1"> background-color</label><br>
+<label><input type="radio" name="q12" value="0"> bg-color</label><br>
+<label><input type="radio" name="q12" value="0"> bgcolor</label>
+</div>
+
+<!-- Question 13 -->
+<div class="question">
+<p><b>13. Which CSS unit is relative to the parent element?</b></p>
+<label><input type="radio" name="q13" value="0"> px</label><br>
+<label><input type="radio" name="q13" value="1"> em</label><br>
+<label><input type="radio" name="q13" value="0"> cm</label><br>
+<label><input type="radio" name="q13" value="0"> pt</label>
+</div>
+
+<!-- Question 14 -->
+<div class="question">
+<p><b>14. Which CSS unit represents percentage?</b></p>
+<label><input type="radio" name="q14" value="0"> px</label><br>
+<label><input type="radio" name="q14" value="1"> %</label><br>
+<label><input type="radio" name="q14" value="0"> em</label><br>
+<label><input type="radio" name="q14" value="0"> rem</label>
+</div>
+
+<!-- Question 15 -->
+<div class="question">
+<p><b>15. Which file extension is used for CSS files?</b></p>
+<label><input type="radio" name="q15" value="0"> .html</label><br>
+<label><input type="radio" name="q15" value="1"> .css</label><br>
+<label><input type="radio" name="q15" value="0"> .js</label><br>
+<label><input type="radio" name="q15" value="0"> .xml</label>
+</div>
+
+<!-- Question 16 -->
+<div class="question">
+<p><b>16. Which property and value pair is correct?</b></p>
+<label><input type="radio" name="q16" value="0"> color=red;</label><br>
+<label><input type="radio" name="q16" value="1"> color:red;</label><br>
+<label><input type="radio" name="q16" value="0"> color(red);</label><br>
+<label><input type="radio" name="q16" value="0"> color-red;</label>
+</div>
+
+<!-- Question 17 -->
+<div class="question">
+<p><b>17. Which CSS type keeps styles in a separate file?</b></p>
+<label><input type="radio" name="q17" value="0"> Inline CSS</label><br>
+<label><input type="radio" name="q17" value="0"> Internal CSS</label><br>
+<label><input type="radio" name="q17" value="1"> External CSS</label><br>
+<label><input type="radio" name="q17" value="0"> Embedded CSS</label>
+</div>
+
+<!-- Question 18 -->
+<div class="question">
+<p><b>18. Which HTML section usually contains the &lt;link&gt; tag?</b></p>
+<label><input type="radio" name="q18" value="1"> &lt;head&gt;</label><br>
+<label><input type="radio" name="q18" value="0"> &lt;body&gt;</label><br>
+<label><input type="radio" name="q18" value="0"> &lt;footer&gt;</label><br>
+<label><input type="radio" name="q18" value="0"> &lt;section&gt;</label>
+</div>
+
+<!-- Question 19 -->
+<div class="question">
+<p><b>19. Which CSS unit is best for responsive font sizing relative to the root element?</b></p>
+<label><input type="radio" name="q19" value="0"> px</label><br>
+<label><input type="radio" name="q19" value="1"> rem</label><br>
+<label><input type="radio" name="q19" value="0"> cm</label><br>
+<label><input type="radio" name="q19" value="0"> in</label>
+</div>
+
+<!-- Question 20 -->
+<div class="question">
+<p><b>20. What is the main purpose of CSS?</b></p>
+<label><input type="radio" name="q20" value="0"> Create databases</label><br>
+<label><input type="radio" name="q20" value="1"> Style web pages</label><br>
+<label><input type="radio" name="q20" value="0"> Execute JavaScript</label><br>
+<label><input type="radio" name="q20" value="0"> Store user data</label>
+</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Question 21 -->
+<div class="question">
+<p><b>21. CSS is mainly used to ________.</b></p>
+<label><input type="radio" name="q21" value="1"> Style web pages</label><br>
+<label><input type="radio" name="q21" value="0"> Create databases</label><br>
+<label><input type="radio" name="q21" value="0"> Write server code</label><br>
+<label><input type="radio" name="q21" value="0"> Store files</label>
+</div>
+
+<!-- Question 22 -->
+<div class="question">
+<p><b>22. Which CSS type has the highest priority?</b></p>
+<label><input type="radio" name="q22" value="1"> Inline CSS</label><br>
+<label><input type="radio" name="q22" value="0"> Internal CSS</label><br>
+<label><input type="radio" name="q22" value="0"> External CSS</label><br>
+<label><input type="radio" name="q22" value="0"> Imported CSS</label>
+</div>
+
+<!-- Question 23 -->
+<div class="question">
+<p><b>23. Which symbol is used to separate a property and value?</b></p>
+<label><input type="radio" name="q23" value="1"> :</label><br>
+<label><input type="radio" name="q23" value="0"> =</label><br>
+<label><input type="radio" name="q23" value="0"> -</label><br>
+<label><input type="radio" name="q23" value="0"> ;</label>
+</div>
+
+<!-- Question 24 -->
+<div class="question">
+<p><b>24. Which symbol ends a CSS declaration?</b></p>
+<label><input type="radio" name="q24" value="0"> :</label><br>
+<label><input type="radio" name="q24" value="1"> ;</label><br>
+<label><input type="radio" name="q24" value="0"> ,</label><br>
+<label><input type="radio" name="q24" value="0"> .</label>
+</div>
+
+<!-- Question 25 -->
+<div class="question">
+<p><b>25. CSS rules are enclosed inside ________.</b></p>
+<label><input type="radio" name="q25" value="1"> Curly braces { }</label><br>
+<label><input type="radio" name="q25" value="0"> Parentheses ( )</label><br>
+<label><input type="radio" name="q25" value="0"> Square brackets [ ]</label><br>
+<label><input type="radio" name="q25" value="0"> Angle brackets &lt; &gt;</label>
+</div>
+
+<!-- Question 26 -->
+<div class="question">
+<p><b>26. Which CSS unit is fixed in size?</b></p>
+<label><input type="radio" name="q26" value="1"> px</label><br>
+<label><input type="radio" name="q26" value="0"> %</label><br>
+<label><input type="radio" name="q26" value="0"> em</label><br>
+<label><input type="radio" name="q26" value="0"> rem</label>
+</div>
+
+<!-- Question 27 -->
+<div class="question">
+<p><b>27. Which CSS unit is relative to the parent element?</b></p>
+<label><input type="radio" name="q27" value="0"> px</label><br>
+<label><input type="radio" name="q27" value="1"> em</label><br>
+<label><input type="radio" name="q27" value="0"> cm</label><br>
+<label><input type="radio" name="q27" value="0"> mm</label>
+</div>
+
+<!-- Question 28 -->
+<div class="question">
+<p><b>28. Which CSS unit is relative to the root element?</b></p>
+<label><input type="radio" name="q28" value="0"> px</label><br>
+<label><input type="radio" name="q28" value="1"> rem</label><br>
+<label><input type="radio" name="q28" value="0"> em</label><br>
+<label><input type="radio" name="q28" value="0"> %</label>
+</div>
+
+<!-- Question 29 -->
+<div class="question">
+<p><b>29. Which HTML element is styled in this rule?<br>h1 { color: blue; }</b></p>
+<label><input type="radio" name="q29" value="1"> h1</label><br>
+<label><input type="radio" name="q29" value="0"> p</label><br>
+<label><input type="radio" name="q29" value="0"> div</label><br>
+<label><input type="radio" name="q29" value="0"> body</label>
+</div>
+
+<!-- Question 30 -->
+<div class="question">
+<p><b>30. Which is considered the best practice for large websites?</b></p>
+<label><input type="radio" name="q30" value="0"> Inline CSS</label><br>
+<label><input type="radio" name="q30" value="0"> Internal CSS</label><br>
+<label><input type="radio" name="q30" value="1"> External CSS</label><br>
+<label><input type="radio" name="q30" value="0"> Embedded CSS</label>
+</div>
+<!-- Question 31 -->
+<div class="question">
+<p><b>31. Which CSS property is used to change the font style?</b></p>
+<label><input type="radio" name="q31" value="0"> text-style</label><br>
+<label><input type="radio" name="q31" value="1"> font-family</label><br>
+<label><input type="radio" name="q31" value="0"> font-type</label><br>
+<label><input type="radio" name="q31" value="0"> family-font</label>
+</div>
+
+<!-- Question 32 -->
+<div class="question">
+<p><b>32. Which CSS unit is commonly used for responsive layouts?</b></p>
+<label><input type="radio" name="q32" value="0"> px</label><br>
+<label><input type="radio" name="q32" value="1"> %</label><br>
+<label><input type="radio" name="q32" value="0"> cm</label><br>
+<label><input type="radio" name="q32" value="0"> mm</label>
+</div>
+
+<!-- Question 33 -->
+<div class="question">
+<p><b>33. Which CSS property changes the size of text?</b></p>
+<label><input type="radio" name="q33" value="1"> font-size</label><br>
+<label><input type="radio" name="q33" value="0"> text-size</label><br>
+<label><input type="radio" name="q33" value="0"> size</label><br>
+<label><input type="radio" name="q33" value="0"> font-style</label>
+</div>
+
+<!-- Question 34 -->
+<div class="question">
+<p><b>34. Which CSS property changes the background of a webpage?</b></p>
+<label><input type="radio" name="q34" value="1"> background-color</label><br>
+<label><input type="radio" name="q34" value="0"> page-color</label><br>
+<label><input type="radio" name="q34" value="0"> bg</label><br>
+<label><input type="radio" name="q34" value="0"> color</label>
+</div>
+
+<!-- Question 35 -->
+<div class="question">
+<p><b>35. Which CSS type is easiest to reuse across multiple pages?</b></p>
+<label><input type="radio" name="q35" value="0"> Inline CSS</label><br>
+<label><input type="radio" name="q35" value="0"> Internal CSS</label><br>
+<label><input type="radio" name="q35" value="1"> External CSS</label><br>
+<label><input type="radio" name="q35" value="0"> Embedded CSS</label>
+</div>
+
+<!-- Question 36 -->
+<div class="question">
+<p><b>36. Which HTML tag is connected with CSS using the href attribute?</b></p>
+<label><input type="radio" name="q36" value="1"> link</label><br>
+<label><input type="radio" name="q36" value="0"> style</label><br>
+<label><input type="radio" name="q36" value="0"> script</label><br>
+<label><input type="radio" name="q36" value="0"> css</label>
+</div>
+
+<!-- Question 37 -->
+<div class="question">
+<p><b>37. Which symbol begins a CSS class selector?</b></p>
+<label><input type="radio" name="q37" value="1"> . (dot)</label><br>
+<label><input type="radio" name="q37" value="0"> #</label><br>
+<label><input type="radio" name="q37" value="0"> *</label><br>
+<label><input type="radio" name="q37" value="0"> @</label>
+</div>
+
+<!-- Question 38 -->
+<div class="question">
+<p><b>38. Which symbol begins a CSS ID selector?</b></p>
+<label><input type="radio" name="q38" value="0"> .</label><br>
+<label><input type="radio" name="q38" value="1"> #</label><br>
+<label><input type="radio" name="q38" value="0"> *</label><br>
+<label><input type="radio" name="q38" value="0"> @</label>
+</div>
+
+<!-- Question 39 -->
+<div class="question">
+<p><b>39. Which part of CSS selects an HTML element?</b></p>
+<label><input type="radio" name="q39" value="1"> Selector</label><br>
+<label><input type="radio" name="q39" value="0"> Property</label><br>
+<label><input type="radio" name="q39" value="0"> Value</label><br>
+<label><input type="radio" name="q39" value="0"> Attribute</label>
+</div>
+
+<!-- Question 40 -->
+<div class="question">
+<p><b>40. Which part of CSS specifies what style should be applied?</b></p>
+<label><input type="radio" name="q40" value="0"> Selector</label><br>
+<label><input type="radio" name="q40" value="1"> Property</label><br>
+<label><input type="radio" name="q40" value="0"> Element</label><br>
+<label><input type="radio" name="q40" value="0"> Tag</label>
+</div>
+<!-- Question 41 -->
+<div class="question">
+<p><b>41. Which part of CSS specifies the style value?</b></p>
+<label><input type="radio" name="q41" value="0"> Selector</label><br>
+<label><input type="radio" name="q41" value="0"> Property</label><br>
+<label><input type="radio" name="q41" value="1"> Value</label><br>
+<label><input type="radio" name="q41" value="0"> Element</label>
+</div>
+
+<!-- Question 42 -->
+<div class="question">
+<p><b>42. Which CSS file extension is correct?</b></p>
+<label><input type="radio" name="q42" value="0"> .html</label><br>
+<label><input type="radio" name="q42" value="1"> .css</label><br>
+<label><input type="radio" name="q42" value="0"> .js</label><br>
+<label><input type="radio" name="q42" value="0"> .php</label>
+</div>
+
+<!-- Question 43 -->
+<div class="question">
+<p><b>43. Which CSS unit is best for fixed-size layouts?</b></p>
+<label><input type="radio" name="q43" value="1"> px</label><br>
+<label><input type="radio" name="q43" value="0"> %</label><br>
+<label><input type="radio" name="q43" value="0"> rem</label><br>
+<label><input type="radio" name="q43" value="0"> em</label>
+</div>
+
+<!-- Question 44 -->
+<div class="question">
+<p><b>44. Which CSS unit adjusts according to the parent element?</b></p>
+<label><input type="radio" name="q44" value="0"> px</label><br>
+<label><input type="radio" name="q44" value="1"> em</label><br>
+<label><input type="radio" name="q44" value="0"> cm</label><br>
+<label><input type="radio" name="q44" value="0"> pt</label>
+</div>
+
+<!-- Question 45 -->
+<div class="question">
+<p><b>45. Which CSS unit adjusts according to the root element?</b></p>
+<label><input type="radio" name="q45" value="0"> em</label><br>
+<label><input type="radio" name="q45" value="1"> rem</label><br>
+<label><input type="radio" name="q45" value="0"> px</label><br>
+<label><input type="radio" name="q45" value="0"> mm</label>
+</div>
+
+<!-- Question 46 -->
+<div class="question">
+<p><b>46. Which of the following is a CSS best practice?</b></p>
+<label><input type="radio" name="q46" value="0"> Write all styles inline</label><br>
+<label><input type="radio" name="q46" value="1"> Use external CSS files</label><br>
+<label><input type="radio" name="q46" value="0"> Avoid comments</label><br>
+<label><input type="radio" name="q46" value="0"> Repeat the same styles</label>
+</div>
+
+<!-- Question 47 -->
+<div class="question">
+<p><b>47. Why are comments used in CSS?</b></p>
+<label><input type="radio" name="q47" value="0"> To execute code</label><br>
+<label><input type="radio" name="q47" value="1"> To explain the code</label><br>
+<label><input type="radio" name="q47" value="0"> To style HTML</label><br>
+<label><input type="radio" name="q47" value="0"> To link CSS files</label>
+</div>
+
+<!-- Question 48 -->
+<div class="question">
+<p><b>48. Which CSS type separates design from HTML content?</b></p>
+<label><input type="radio" name="q48" value="0"> Inline CSS</label><br>
+<label><input type="radio" name="q48" value="0"> Internal CSS</label><br>
+<label><input type="radio" name="q48" value="1"> External CSS</label><br>
+<label><input type="radio" name="q48" value="0"> Embedded CSS</label>
+</div>
+
+<!-- Question 49 -->
+<div class="question">
+<p><b>49. CSS helps improve ________.</b></p>
+<label><input type="radio" name="q49" value="0"> Database performance</label><br>
+<label><input type="radio" name="q49" value="1"> User experience</label><br>
+<label><input type="radio" name="q49" value="0"> Server speed</label><br>
+<label><input type="radio" name="q49" value="0"> Internet connection</label>
+</div>
+
+<!-- Question 50 -->
+<div class="question">
+<p><b>50. Which statement about CSS is correct?</b></p>
+<label><input type="radio" name="q50" value="1"> CSS is used to style HTML pages.</label><br>
+<label><input type="radio" name="q50" value="0"> CSS is a programming language.</label><br>
+<label><input type="radio" name="q50" value="0"> CSS is used to create databases.</label><br>
+<label><input type="radio" name="q50" value="0"> CSS is used to write server-side code.</label>
+</div>

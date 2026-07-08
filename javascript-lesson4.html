@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lesson 4 - Arrays in JavaScript</title>
+
+<style>
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f4f4;
+    line-height:1.6;
+}
+
+header{
+    background:#f7df1e;
+    padding:20px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#222;
+}
+
+pre{
+    background:#1e1e1e;
+    color:#fff;
+    padding:15px;
+    overflow-x:auto;
+    border-radius:8px;
+}
+
+.output{
+    background:#e8f5e9;
+    border-left:5px solid green;
+    padding:10px;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+📘 Lesson 4: Arrays in JavaScript
+</header>
+
+<div class="container">
+
+<!-- 1 -->
+<div class="card">
+<h2>1. What is an Array?</h2>
+<p>An array is a special variable that stores multiple values in one variable.</p>
+
+<pre>
+let fruits = ["Apple", "Banana", "Mango"];
+</pre>
+
+</div>
+
+<!-- 2 -->
+<div class="card">
+<h2>2. Why We Use Arrays</h2>
+<ul>
+<li>Store multiple values</li>
+<li>Manage large data</li>
+<li>Easy to use lists</li>
+</ul>
+
+<pre>
+let marks = [80, 90, 70, 85];
+</pre>
+</div>
+
+<!-- 3 -->
+<div class="card">
+<h2>3. Creating Arrays</h2>
+
+<h3>Method 1</h3>
+<pre>
+let colors = ["Red", "Green", "Blue"];
+</pre>
+
+<h3>Method 2</h3>
+<pre>
+let numbers = new Array(10, 20, 30);
+</pre>
+</div>
+
+<!-- 4 -->
+<div class="card">
+<h2>4. Accessing Array Elements</h2>
+
+<pre>
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits[0]);
+console.log(fruits[1]);
+</pre>
+
+<div class="output">
+Output:
+Apple<br>
+Banana
+</div>
+</div>
+
+<!-- 5 -->
+<div class="card">
+<h2>5. Changing Array Elements</h2>
+
+<pre>
+let fruits = ["Apple", "Banana", "Mango"];
+
+fruits[1] = "Orange";
+
+console.log(fruits);
+</pre>
+
+<div class="output">
+["Apple", "Orange", "Mango"]
+</div>
+</div>
+
+<!-- 6 -->
+<div class="card">
+<h2>6. Array Length Property</h2>
+
+<pre>
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits.length);
+</pre>
+
+<div class="output">
+3
+</div>
+</div>
+
+<!-- 7 -->
+<div class="card">
+<h2>7. Array Methods (push, pop)</h2>
+
+<h3>push()</h3>
+<pre>
+let fruits = ["Apple", "Banana"];
+fruits.push("Mango");
+</pre>
+
+<h3>pop()</h3>
+<pre>
+fruits.pop();
+</pre>
+</div>
+
+<!-- 8 -->
+<div class="card">
+<h2>8. Array Methods (shift, unshift)</h2>
+
+<h3>shift()</h3>
+<pre>
+fruits.shift();
+</pre>
+
+<h3>unshift()</h3>
+<pre>
+fruits.unshift("Apple");
+</pre>
+</div>
+
+<!-- 9 -->
+<div class="card">
+<h2>9. Looping Through Arrays</h2>
+
+<h3>for loop</h3>
+<pre>
+for(let i = 0; i < fruits.length; i++){
+    console.log(fruits[i]);
+}
+</pre>
+
+<h3>forEach</h3>
+<pre>
+fruits.forEach(function(item){
+    console.log(item);
+});
+</pre>
+</div>
+
+<!-- 10 -->
+<div class="card">
+<h2>10. Practical Examples</h2>
+
+<h3>Student List</h3>
+<pre>
+let students = ["Anu", "Rahul", "Kavi"];
+</pre>
+
+<h3>Total Marks</h3>
+<pre>
+let marks = [80, 90, 70];
+let total = marks[0] + marks[1] + marks[2];
+console.log(total);
+</pre>
+
+<h3>Find Highest Value</h3>
+<pre>
+let numbers = [10, 50, 30];
+console.log(Math.max(...numbers));
+</pre>
+
+<h3>Add Item</h3>
+<pre>
+let items = ["Pen", "Book"];
+items.push("Pencil");
+</pre>
+
+<h3>Print Items</h3>
+<pre>
+for(let item of items){
+    console.log(item);
+}
+
+
+</body>
+</html>

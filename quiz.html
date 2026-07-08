@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h2>Learn Online</h2>
+    <a href="dashboard.html">Dashboard</a>
+</nav>
+
+<h1>HTML Quiz</h1>
+
+<form>
+
+<p>1. What does HTML stand for?</p>
+
+<input type="radio" name="q1"> HyperText Markup Language<br>
+<input type="radio" name="q1"> High Text Machine Language<br>
+<input type="radio" name="q1"> Home Tool Markup Language<br><br>
+
+<p>2. Which tag creates the largest heading?</p>
+
+<input type="radio" name="q2"> &lt;p&gt;<br>
+<input type="radio" name="q2"> &lt;h1&gt;<br>
+<input type="radio" name="q2"> &lt;div&gt;<br><br>
+
+<button type="button" onclick="submitQuiz()">Submit Quiz</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Quiz</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Learn Online</h2>
+</nav>
+
+<main>
+
+<h1>HTML Quiz</h1>
+
+<form id="quizForm">
+
+<h3>1. What does HTML stand for?</h3>
+
+<input type="radio" name="q1" value="correct">
+HyperText Markup Language<br>
+
+<input type="radio" name="q1">
+HyperText Machine Language<br>
+
+<input type="radio" name="q1">
+Home Tool Markup Language<br><br>
+
+
+<h3>2. Which tag creates a paragraph?</h3>
+
+<input type="radio" name="q2">
+h1<br>
+
+<input type="radio" name="q2" value="correct">
+p<br>
+
+<input type="radio" name="q2">
+img<br><br>
+
+
+<h3>3. Which tag inserts an image?</h3>
+
+<input type="radio" name="q3">
+table<br>
+
+<input type="radio" name="q3" value="correct">
+img<br>
+
+<input type="radio" name="q3">
+body<br><br>
+
+
+<button type="button" onclick="checkQuiz()">Submit Quiz</button>
+
+</form>
+
+<h2 id="result"></h2>
+
+</main>
+
+<script>
+
+function checkQuiz(){
+
+let score = 0;
+
+let answers = document.querySelectorAll("input[value='correct']:checked");
+
+score = answers.length;
+
+document.getElementById("result").innerHTML =
+"Your Score: " + score + "/3";
+
+}
+
+</script>
+
+</body>
+</html>    

@@ -1,0 +1,522 @@
+    <title>HTML Lessons 41 to 45</title>
+</head>
+<body>
+
+<h1>41. HTML Forms</h1>
+
+<h2>Definition</h2>
+<p>An HTML form is used to collect user information such as name, email, password, and phone number.</p>
+
+<h2>Common Form Tags</h2>
+<ul>
+    <li>&lt;form&gt; – Creates a form.</li>
+    <li>&lt;input&gt; – Accepts user input.</li>
+    <li>&lt;label&gt; – Adds a label.</li>
+    <li>&lt;button&gt; – Submits the form.</li>
+</ul>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;HTML Form&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;h2&gt;Student Form&lt;/h2&gt;
+
+&lt;form&gt;
+Name:
+&lt;input type="text"&gt;&lt;br&gt;&lt;br&gt;
+
+Email:
+&lt;input type="email"&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;input type="submit" value="Submit"&gt;
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+<ul>
+<li>Collects user information.</li>
+<li>Easy to use.</li>
+<li>Supports many input types.</li>
+</ul>
+
+<hr>
+
+<h1>42. HTML Form Elements</h1>
+
+<h2>Definition</h2>
+<p>Form elements are HTML tags used inside a form to collect different types of user data.</p>
+
+<h2>Common Form Elements</h2>
+
+<ul>
+<li>&lt;input&gt;</li>
+<li>&lt;label&gt;</li>
+<li>&lt;textarea&gt;</li>
+<li>&lt;select&gt;</li>
+<li>&lt;option&gt;</li>
+<li>&lt;button&gt;</li>
+</ul>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;form&gt;
+
+&lt;label&gt;Name:&lt;/label&gt;
+&lt;input type="text"&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;label&gt;Message:&lt;/label&gt;
+&lt;textarea rows="4" cols="30"&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;button&gt;Submit&lt;/button&gt;
+
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+
+<ul>
+<li>Makes forms interactive.</li>
+<li>Easy data collection.</li>
+<li>User-friendly.</li>
+</ul>
+
+<hr>
+
+<h1>43. HTML Input Types</h1>
+
+<h2>Definition</h2>
+
+<p>The <b>type</b> attribute of the <b>&lt;input&gt;</b> tag specifies the kind of data the user should enter.</p>
+
+<h2>Common Input Types</h2>
+
+<ul>
+<li>text</li>
+<li>password</li>
+<li>email</li>
+<li>number</li>
+<li>date</li>
+<li>radio</li>
+<li>checkbox</li>
+<li>file</li>
+<li>submit</li>
+</ul>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;form&gt;
+
+Name:
+&lt;input type="text"&gt;&lt;br&gt;&lt;br&gt;
+
+Password:
+&lt;input type="password"&gt;&lt;br&gt;&lt;br&gt;
+
+Email:
+&lt;input type="email"&gt;&lt;br&gt;&lt;br&gt;
+
+Age:
+&lt;input type="number"&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;input type="submit"&gt;
+
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+
+<ul>
+<li>Accepts different types of data.</li>
+<li>Improves validation.</li>
+<li>Easy to use.</li>
+</ul>
+
+<hr>
+
+<h1>44. HTML Input Attributes</h1>
+
+<h2>Definition</h2>
+
+<p>Input attributes provide additional information and control the behavior of input fields.</p>
+
+<h2>Common Attributes</h2>
+
+<ul>
+<li>placeholder</li>
+<li>required</li>
+<li>maxlength</li>
+<li>readonly</li>
+<li>disabled</li>
+<li>value</li>
+</ul>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;form&gt;
+
+&lt;input type="text"
+placeholder="Enter Name"
+required&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;input type="text"
+value="India"
+readonly&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;input type="submit"&gt;
+
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+
+<ul>
+<li>Improves user experience.</li>
+<li>Prevents invalid input.</li>
+<li>Makes forms easier to use.</li>
+</ul>
+
+<hr>
+
+<h1>45. HTML Buttons</h1>
+
+<h2>Definition</h2>
+
+<p>The <b>&lt;button&gt;</b> tag creates a clickable button.</p>
+
+<h2>Types of Buttons</h2>
+
+<ul>
+<li>Submit</li>
+<li>Reset</li>
+<li>Button</li>
+</ul>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;form&gt;
+
+&lt;button type="submit"&gt;Submit&lt;/button&gt;
+
+&lt;button type="reset"&gt;Reset&lt;/button&gt;
+
+&lt;button type="button"&gt;Click Me&lt;/button&gt;
+
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+
+<ul>
+<li>Performs actions.</li>
+<li>Easy to customize.</li>
+<li>Improves navigation.</li>
+</ul>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Lessons 46 to 50</title>
+</head>
+<body>
+
+<h1>46. HTML Select, Textarea and Datalist</h1>
+
+<h2>Definition</h2>
+<p><b>&lt;select&gt;</b> creates a drop-down list.</p>
+<p><b>&lt;textarea&gt;</b> accepts multiple lines of text.</p>
+<p><b>&lt;datalist&gt;</b> provides suggestions while typing.</p>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;form&gt;
+
+Select Course:
+&lt;select&gt;
+&lt;option&gt;BCA&lt;/option&gt;
+&lt;option&gt;BSc&lt;/option&gt;
+&lt;option&gt;BCom&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;br&gt;&lt;br&gt;
+
+Feedback:
+&lt;textarea rows="4" cols="30"&gt;&lt;/textarea&gt;
+
+&lt;br&gt;&lt;br&gt;
+
+City:
+&lt;input list="cities"&gt;
+
+&lt;datalist id="cities"&gt;
+&lt;option value="Chennai"&gt;
+&lt;option value="Coimbatore"&gt;
+&lt;option value="Madurai"&gt;
+&lt;/datalist&gt;
+
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+<ul>
+    <li>Easy selection.</li>
+    <li>Accepts long text.</li>
+    <li>Provides suggestions.</li>
+</ul>
+
+<hr>
+
+<h1>47. HTML Semantic Elements</h1>
+
+<h2>Definition</h2>
+<p>Semantic elements clearly describe the purpose of the content.</p>
+
+<h2>Common Semantic Tags</h2>
+<ul>
+    <li>&lt;header&gt;</li>
+    <li>&lt;nav&gt;</li>
+    <li>&lt;main&gt;</li>
+    <li>&lt;section&gt;</li>
+    <li>&lt;article&gt;</li>
+    <li>&lt;aside&gt;</li>
+    <li>&lt;footer&gt;</li>
+</ul>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;header&gt;
+&lt;h2&gt;My Website&lt;/h2&gt;
+&lt;/header&gt;
+
+&lt;nav&gt;
+Home | About | Contact
+&lt;/nav&gt;
+
+&lt;section&gt;
+&lt;h3&gt;Welcome&lt;/h3&gt;
+&lt;p&gt;This is my webpage.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;footer&gt;
+Copyright 2026
+&lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+<ul>
+    <li>Improves readability.</li>
+    <li>Better SEO.</li>
+    <li>Easy website structure.</li>
+</ul>
+
+<hr>
+
+<h1>48. HTML Entities and Symbols</h1>
+
+<h2>Definition</h2>
+<p>HTML entities are special codes used to display reserved characters and symbols.</p>
+
+<h2>Common Entities</h2>
+<ul>
+    <li>&amp;lt; = &lt;</li>
+    <li>&amp;gt; = &gt;</li>
+    <li>&amp;amp; = &amp;</li>
+    <li>&amp;copy; = ©</li>
+    <li>&amp;reg; = ®</li>
+    <li>&amp;nbsp; = Space</li>
+</ul>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+
+&lt;p&gt;&amp;copy; 2026 My Website&lt;/p&gt;
+
+&lt;p&gt;5 &amp;lt; 10&lt;/p&gt;
+
+&lt;p&gt;Tom &amp;amp; Jerry&lt;/p&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+<ul>
+    <li>Displays special symbols.</li>
+    <li>Prevents HTML errors.</li>
+    <li>Improves webpage appearance.</li>
+</ul>
+
+<hr>
+
+<h1>49. Common Beginner Mistakes and Best Practices</h1>
+
+<h2>Common Mistakes</h2>
+<ul>
+    <li>Forgetting closing tags.</li>
+    <li>Incorrect nesting of tags.</li>
+    <li>Missing &lt;!DOCTYPE html&gt;.</li>
+    <li>Not saving the file with .html.</li>
+    <li>Missing alt attribute for images.</li>
+</ul>
+
+<h2>Best Practices</h2>
+<ul>
+    <li>Use proper indentation.</li>
+    <li>Write meaningful titles.</li>
+    <li>Validate HTML code.</li>
+    <li>Use semantic elements.</li>
+    <li>Keep code clean and organized.</li>
+</ul>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Best Practice&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;h1&gt;Welcome&lt;/h1&gt;
+
+&lt;p&gt;This is a simple HTML page.&lt;/p&gt;
+
+&lt;img src="image.jpg" alt="Sample Image"&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<hr>
+
+<h1>50. Mini Project – Student Registration</h1>
+
+<h2>Definition</h2>
+<p>A Student Registration Form collects student details using HTML form elements.</p>
+
+<h2>Example Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Student Registration&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;h2&gt;Student Registration Form&lt;/h2&gt;
+
+&lt;form&gt;
+
+Name:
+&lt;input type="text" required&gt;&lt;br&gt;&lt;br&gt;
+
+Email:
+&lt;input type="email" required&gt;&lt;br&gt;&lt;br&gt;
+
+Phone:
+&lt;input type="tel"&gt;&lt;br&gt;&lt;br&gt;
+
+Gender:
+&lt;input type="radio" name="gender"&gt; Male
+&lt;input type="radio" name="gender"&gt; Female
+
+&lt;br&gt;&lt;br&gt;
+
+Course:
+&lt;select&gt;
+&lt;option&gt;BCA&lt;/option&gt;
+&lt;option&gt;BSc&lt;/option&gt;
+&lt;option&gt;BCom&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;br&gt;&lt;br&gt;
+
+Address:
+&lt;br&gt;
+&lt;textarea rows="4" cols="30"&gt;&lt;/textarea&gt;
+
+&lt;br&gt;&lt;br&gt;
+
+&lt;button type="submit"&gt;Register&lt;/button&gt;
+&lt;button type="reset"&gt;Reset&lt;/button&gt;
+
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h2>Advantages</h2>
+<ul>
+    <li>Collects student information.</li>
+    <li>Demonstrates HTML forms and input controls.</li>
+    <li>Combines multiple HTML concepts.</li>
+</ul>
+
+</body>
+</html>

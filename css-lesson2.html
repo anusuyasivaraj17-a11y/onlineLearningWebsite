@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Lesson 2 - CSS Selectors and Colors</title>
+
+<style>
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    margin:20px;
+    line-height:1.8;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#0d6efd;
+}
+
+h2{
+    color:#333;
+    margin-top:30px;
+}
+
+h3{
+    color:#555;
+}
+
+pre{
+    background:#272822;
+    color:white;
+    padding:15px;
+    border-radius:5px;
+    overflow:auto;
+}
+
+ul{
+    margin-left:20px;
+}
+
+hr{
+    margin:30px 0;
+}
+
+.next-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.next-btn:hover{
+    background:#084298;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Lesson 2: CSS Selectors and Colors</h1>
+
+<p>
+In this lesson, you will learn how to select HTML elements and apply different styles using CSS selectors.
+</p>
+
+<hr>
+
+<h2>1. Element Selector</h2>
+
+<p>
+An <b>Element Selector</b> selects all HTML elements with the same tag name.
+For example, if you select the <b>h1</b> element, every heading written with the &lt;h1&gt; tag will receive the same style.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+element{
+    property:value;
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;h1&gt;Welcome&lt;/h1&gt;
+&lt;p&gt;This is CSS.&lt;/p&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+h1{
+    color:blue;
+}
+
+p{
+    color:red;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The heading appears in blue.</li>
+<li>The paragraph appears in red.</li>
+</ul>
+
+<hr>
+
+<h2>2. Class Selector</h2>
+
+<p>
+A <b>Class Selector</b> selects one or more HTML elements that have the same class name.
+It begins with a <b>dot (.)</b>.
+Classes are useful when multiple elements need the same style.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+.classname{
+    property:value;
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;h2 class="title"&gt;CSS Course&lt;/h2&gt;
+
+&lt;p class="title"&gt;
+Learning CSS is fun.
+&lt;/p&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+.title{
+    color:green;
+    font-size:25px;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>Both elements become green.</li>
+<li>The font size becomes 25px.</li>
+</ul>
+
+<hr>
+
+<h2>3. ID Selector</h2>
+
+<p>
+An <b>ID Selector</b> is used to style one unique HTML element.
+Every ID should have a unique name and starts with the <b>#</b> symbol.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+#idname{
+    property:value;
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;h1 id="heading"&gt;
+Welcome to CSS
+&lt;/h1&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+#heading{
+    color:purple;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>Only the heading with the ID "heading" changes to purple.</li>
+</ul>
+
+<hr>
+
+<h2>4. Universal Selector</h2>
+
+<p>
+The <b>Universal Selector</b> selects every HTML element on the webpage.
+It is represented using the <b>*</b> symbol.
+This selector is commonly used to remove default margins and padding.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+*{
+    property:value;
+}
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+*{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>All elements have zero margin.</li>
+<li>All elements have zero padding.</li>
+<li>The entire webpage uses the Arial font.</li>
+</ul>
+
+<hr>
+
+<h2>5. Grouping Selector</h2>
+
+<p>
+A <b>Grouping Selector</b> allows you to apply the same CSS style to multiple HTML elements.
+Separate each selector with a comma (,).
+This reduces repeated code and makes CSS easier to maintain.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+h1,p,h2{
+    color:blue;
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;h1&gt;Heading&lt;/h1&gt;
+
+&lt;h2&gt;Sub Heading&lt;/h2&gt;
+
+&lt;p&gt;Hello World&lt;/p&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+h1,h2,p{
+    color:blue;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The heading becomes blue.</li>
+<li>The subheading becomes blue.</li>
+<li>The paragraph becomes blue.</li>
+</ul>
+
+
+<h2>6. Text Color</h2>
+
+<p>
+The <b>color</b> property is used to change the color of text in CSS.
+You can specify colors using color names, RGB values, or HEX codes.
+</p>
+
+<h3>Example 1 (Color Name)</h3>
+
+<pre>
+h1{
+    color:red;
+}
+</pre>
+
+<h3>Example 2 (RGB Value)</h3>
+
+<pre>
+h1{
+    color:rgb(0,0,255);
+}
+</pre>
+
+<h3>Example 3 (HEX Value)</h3>
+
+<pre>
+h1{
+    color:#008000;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+    <li>Text becomes red using a color name.</li>
+    <li>Text becomes blue using RGB values.</li>
+    <li>Text becomes green using a HEX code.</li>
+</ul>
+
+<hr>
+
+<h2>7. Background Color</h2>
+
+<p>
+The <b>background-color</b> property changes the background color of an HTML element.
+</p>
+
+<h3>Example</h3>
+
+<pre>
+body{
+    background-color:lightblue;
+}
+</pre>
+
+<h3>Another Example</h3>
+
+<pre>
+div{
+    background-color:yellow;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+    <li>The webpage background becomes light blue.</li>
+    <li>The div background becomes yellow.</li>
+</ul>
+
+<hr>
+
+<h2>8. Background Image</h2>
+
+<p>
+The <b>background-image</b> property is used to display an image as the background of an element.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+background-image:url("image.jpg");
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+body{
+    background-image:url("background.jpg");
+}
+</pre>
+
+<h3>Repeat Example</h3>
+
+<pre>
+body{
+    background-image:url("background.jpg");
+    background-repeat:no-repeat;
+}
+</pre>
+
+<h3>Cover Example</h3>
+
+<pre>
+body{
+    background-image:url("background.jpg");
+    background-size:cover;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+    <li>The image appears as the webpage background.</li>
+    <li><b>background-repeat:no-repeat;</b> prevents repeating.</li>
+    <li><b>background-size:cover;</b> fills the entire page.</li>
+</ul>
+
+<hr>
+
+<h2>9. Opacity</h2>
+
+<p>
+The <b>opacity</b> property controls the transparency of an element.
+Opacity values range from <b>0</b> to <b>1</b>.
+</p>
+
+<table>
+<tr>
+    <th>Value</th>
+    <th>Meaning</th>
+</tr>
+
+<tr>
+    <td>0</td>
+    <td>Invisible</td>
+</tr>
+
+<tr>
+    <td>0.5</td>
+    <td>Half Transparent</td>
+</tr>
+
+<tr>
+    <td>1</td>
+    <td>Fully Visible</td>
+</tr>
+
+</table>
+
+<br>
+
+<h3>Example</h3>
+
+<pre>
+img{
+    opacity:0.5;
+}
+</pre>
+
+<h3>Another Example</h3>
+
+<pre>
+div{
+    opacity:0.8;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+    <li>The image becomes 50% transparent.</li>
+    <li>The div becomes slightly transparent.</li>
+</ul>
+
+<hr>
+
+<h2>10. CSS Gradients</h2>
+
+<p>
+A <b>Gradient</b> creates a smooth transition between two or more colors without using images.
+There are two common types of gradients:
+</p>
+
+<ul>
+    <li>Linear Gradient</li>
+    <li>Radial Gradient</li>
+</ul>
+
+<h3>Linear Gradient</h3>
+
+<h4>Syntax</h4>
+
+<pre>
+background:linear-gradient(red,blue);
+</pre>
+
+<h4>Example</h4>
+
+<pre>
+body{
+    background:linear-gradient(red,blue);
+}
+</pre>
+
+<h4>Left to Right</h4>
+
+<pre>
+body{
+    background:linear-gradient(to right,red,yellow);
+}
+</pre>
+
+<h4>Three Colors</h4>
+
+<pre>
+body{
+    background:linear-gradient(red,yellow,green);
+}
+</pre>
+
+<h3>Radial Gradient</h3>
+
+<h4>Example</h4>
+
+<pre>
+body{
+    background:radial-gradient(red,yellow,green);
+}
+</pre>
+
+<h3>Circular Gradient</h3>
+
+<pre>
+body{
+    background:radial-gradient(circle,red,blue);
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+    <li>Linear gradients display colors in a straight line.</li>
+    <li>Radial gradients display colors in a circular pattern.</li>
+    <li>Gradients create attractive backgrounds without images.</li>
+</ul>
+
+<hr>
+
+<h2>Practice Exercise</h2>
+
+<ol>
+    <li>Create a heading using an Element Selector.</li>
+    <li>Create two paragraphs using a Class Selector.</li>
+    <li>Change one heading using an ID Selector.</li>
+    <li>Use the Universal Selector to change the font family.</li>
+    <li>Apply the same color to h1, h2, and p using a Grouping Selector.</li>
+    <li>Change the page background color.</li>
+    <li>Add a background image.</li>
+    <li>Set an image opacity to 0.5.</li>
+    <li>Create a linear gradient.</li>
+    <li>Create a radial gradient.</li>
+</ol>
+
+<hr>
+
+<h2>Lesson 2 Summary</h2>
+
+<ul>
+    <li><b>Element Selector</b> selects HTML tags.</li>
+    <li><b>Class Selector</b> selects elements with the same class.</li>
+    <li><b>ID Selector</b> selects one unique element.</li>
+    <li><b>Universal Selector</b> selects all elements.</li>
+    <li><b>Grouping Selector</b> styles multiple elements together.</li>
+    <li><b>Text Color</b> changes the text color.</li>
+    <li><b>Background Color</b> changes the page or element background.</li>
+    <li><b>Background Image</b> displays an image as a background.</li>
+    <li><b>Opacity</b> controls transparency.</li>
+    <li><b>CSS Gradients</b> create smooth color transitions without using images.</li>
+</ul>
+
+
+<a href="css-lesson3.html" class="next-btn">Next Lesson →</a>
+
+</div>
+
+</body>
+</html>

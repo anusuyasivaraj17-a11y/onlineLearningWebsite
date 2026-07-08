@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSS Lesson 4 - Layout and Positioning</title>
+
+<style>
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    margin:20px;
+    line-height:1.8;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#0d6efd;
+}
+
+h2{
+    color:#333;
+    margin-top:30px;
+}
+
+h3{
+    color:#555;
+}
+
+pre{
+    background:#272822;
+    color:white;
+    padding:15px;
+    border-radius:5px;
+    overflow:auto;
+}
+
+ul{
+    margin-left:20px;
+}
+
+hr{
+    margin:30px 0;
+}
+
+.next-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.next-btn:hover{
+    background:#084298;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Lesson 4: Layout and Positioning</h1>
+
+<p>
+In this lesson, you will learn how CSS controls the layout and positioning of elements on a webpage. These properties help organize content, create responsive layouts, and improve the appearance of websites.
+</p>
+
+<hr>
+
+<h2>1. Display Property</h2>
+
+<p>
+The <b>display</b> property determines how an HTML element is displayed on a webpage.
+</p>
+
+<h3>Common Values</h3>
+
+<ul>
+<li>block</li>
+<li>inline</li>
+<li>inline-block</li>
+<li>none</li>
+</ul>
+
+<h3>Syntax</h3>
+
+<pre>
+selector{
+    display:value;
+}
+</pre>
+
+<h3>Example</h3>
+
+<b>HTML</b>
+
+<pre>
+&lt;div&gt;Box 1&lt;/div&gt;
+&lt;div&gt;Box 2&lt;/div&gt;
+</pre>
+
+<b>CSS</b>
+
+<pre>
+div{
+    display:inline-block;
+    width:100px;
+    height:50px;
+    background-color:lightblue;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The two boxes appear side by side.</li>
+<li>Each box has a width of 100px and height of 50px.</li>
+</ul>
+
+<hr>
+
+<h2>2. Width and Height</h2>
+
+<p>
+The <b>width</b> and <b>height</b> properties define the size of an HTML element.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+selector{
+    width:value;
+    height:value;
+}
+</pre>
+
+<h3>Example 1</h3>
+
+<pre>
+div{
+    width:300px;
+    height:150px;
+    background-color:yellow;
+}
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+img{
+    width:200px;
+    height:200px;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The div becomes 300px wide and 150px high.</li>
+<li>The image size becomes 200px × 200px.</li>
+</ul>
+
+<hr>
+
+<h2>3. Position Property</h2>
+
+<p>
+The <b>position</b> property controls where an element appears on the webpage.
+</p>
+
+<h3>Position Types</h3>
+
+<ul>
+<li>static</li>
+<li>relative</li>
+<li>absolute</li>
+<li>fixed</li>
+<li>sticky</li>
+</ul>
+
+<h3>Example</h3>
+
+<pre>
+.box{
+    position:relative;
+    left:50px;
+}
+</pre>
+
+<h3>Fixed Position Example</h3>
+
+<pre>
+.menu{
+    position:fixed;
+    top:0;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The box moves 50px to the right.</li>
+<li>The menu remains fixed at the top of the webpage while scrolling.</li>
+</ul>
+
+<hr>
+
+<h2>4. Float</h2>
+
+<p>
+The <b>float</b> property moves an element to the left or right of its container. Other content, such as text, wraps around the floated element.
+</p>
+
+<h3>Values</h3>
+
+<ul>
+<li>left</li>
+<li>right</li>
+<li>none</li>
+</ul>
+
+<h3>Example 1</h3>
+
+<pre>
+img{
+    float:left;
+}
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+.box{
+    float:right;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The image moves to the left.</li>
+<li>The text wraps around the image.</li>
+<li>The box moves to the right side of its container.</li>
+</ul>
+
+<hr>
+
+<h2>5. Clear</h2>
+
+<p>
+The <b>clear</b> property prevents elements from wrapping around floated elements. It forces the next element to appear below the floated content.
+</p>
+
+<h3>Values</h3>
+
+<ul>
+<li>left</li>
+<li>right</li>
+<li>both</li>
+</ul>
+
+<h3>Example</h3>
+
+<pre>
+p{
+    clear:both;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The paragraph starts below all floated elements.</li>
+<li>No text wraps around the floated image or box.</li>
+</ul>
+<hr>
+
+<h2>6. Overflow</h2>
+
+<p>
+The <b>overflow</b> property controls what happens when the content inside an element is too large to fit within its specified width and height.
+</p>
+
+<h3>Common Values</h3>
+
+<ul>
+<li>visible</li>
+<li>hidden</li>
+<li>scroll</li>
+<li>auto</li>
+</ul>
+
+<h3>Syntax</h3>
+
+<pre>
+selector{
+    overflow:value;
+}
+</pre>
+
+<h3>Example 1</h3>
+
+<pre>
+div{
+    width:200px;
+    height:100px;
+    overflow:scroll;
+}
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+div{
+    overflow:hidden;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The first div displays scroll bars.</li>
+<li>The second div hides content that exceeds its size.</li>
+</ul>
+
+<hr>
+
+<h2>7. Z-index</h2>
+
+<p>
+The <b>z-index</b> property controls the stacking order of overlapping elements. Elements with a higher z-index appear above elements with a lower z-index.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+selector{
+    z-index:value;
+}
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+.box1{
+    position:absolute;
+    z-index:1;
+}
+
+.box2{
+    position:absolute;
+    z-index:2;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>Box 2 appears on top of Box 1.</li>
+<li>The higher z-index value is displayed above the lower value.</li>
+</ul>
+
+<hr>
+
+<h2>8. Flexbox Introduction</h2>
+
+<p>
+<b>Flexbox</b> is a one-dimensional layout system that makes it easy to arrange items in rows or columns.
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+.container{
+    display:flex;
+}
+</pre>
+
+<h3>Example 1</h3>
+
+<pre>
+.container{
+    display:flex;
+    justify-content:space-between;
+}
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+.container{
+    display:flex;
+    align-items:center;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>Items are arranged in a flexible row.</li>
+<li>Space is evenly distributed between items.</li>
+<li>Items are vertically aligned in the center.</li>
+</ul>
+
+<hr>
+
+<h2>9. CSS Grid Introduction</h2>
+
+<p>
+<b>CSS Grid</b> is a two-dimensional layout system used to create rows and columns for modern web page layouts.
+</p>
+
+<h3>Example 1</h3>
+
+<pre>
+.container{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+}
+</pre>
+
+<h3>Example 2</h3>
+
+<pre>
+.container{
+    display:grid;
+    gap:20px;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The page is divided into three equal columns.</li>
+<li>A 20px gap appears between each grid item.</li>
+</ul>
+
+<hr>
+
+<h2>10. Responsive Design Basics</h2>
+
+<p>
+Responsive Design ensures that webpages automatically adjust to different screen sizes such as desktops, tablets, and mobile phones.
+</p>
+
+<h3>Media Query Example</h3>
+
+<pre>
+@media(max-width:768px){
+
+body{
+    background-color:lightblue;
+}
+
+}
+</pre>
+
+<h3>Responsive Image</h3>
+
+<pre>
+img{
+    max-width:100%;
+    height:auto;
+}
+</pre>
+
+<h3>Responsive Container</h3>
+
+<pre>
+.container{
+    width:90%;
+    margin:auto;
+}
+</pre>
+
+<h3>Output</h3>
+
+<ul>
+<li>The webpage adapts to different screen sizes.</li>
+<li>Images resize automatically without losing quality.</li>
+<li>The layout becomes mobile-friendly.</li>
+</ul>
+
+<hr>
+
+<h2>Practice Exercise</h2>
+
+<ol>
+<li>Display two boxes side by side using the <b>display</b> property.</li>
+<li>Create a div with a width of 300px and a height of 150px.</li>
+<li>Move a box using the <b>position</b> property.</li>
+<li>Float an image to the left.</li>
+<li>Use <b>clear</b> to place a paragraph below the image.</li>
+<li>Create a scrollable div using <b>overflow</b>.</li>
+<li>Stack two overlapping boxes using <b>z-index</b>.</li>
+<li>Create a simple Flexbox layout.</li>
+<li>Create a three-column CSS Grid layout.</li>
+<li>Write a media query that changes the background color on small screens.</li>
+</ol>
+
+<hr>
+
+<h2>Lesson 4 Summary</h2>
+
+<ul>
+<li><b>Display</b> controls how elements are displayed.</li>
+<li><b>Width</b> and <b>Height</b> define the size of elements.</li>
+<li><b>Position</b> controls the placement of elements.</li>
+<li><b>Float</b> moves elements to the left or right.</li>
+<li><b>Clear</b> prevents wrapping around floated elements.</li>
+<li><b>Overflow</b> controls extra content inside an element.</li>
+<li><b>Z-index</b> controls the stacking order of overlapping elements.</li>
+<li><b>Flexbox</b> creates flexible one-dimensional layouts.</li>
+<li><b>CSS Grid</b> creates two-dimensional layouts.</li>
+<li><b>Responsive Design</b> helps webpages adapt to different screen sizes.</li>
+</ul>
+
+<a href="css-lesson5.html" class="next-btn">Next Lesson →</a>
+
+
+</body>
+</html>

@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 3 - Functions in JavaScript</title>
+
+<style>
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+    line-height:1.7;
+}
+
+header{
+    background:#f7df1e;
+    color:#000;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:#fff;
+    margin-bottom:25px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#333;
+}
+
+h3{
+    color:#444;
+}
+
+pre{
+    background:#272822;
+    color:#fff;
+    padding:15px;
+    overflow:auto;
+    border-radius:5px;
+}
+
+.output{
+    background:#e8f5e9;
+    border-left:5px solid green;
+    padding:10px;
+    margin-top:10px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<h1>JavaScript Course</h1>
+
+<h2>Lesson 3 : Functions in JavaScript</h2>
+
+</header>
+
+<div class="container">
+
+<!-- Topic 1 -->
+
+<div class="card">
+
+<h2>1. What is a Function?</h2>
+
+<p>
+
+A <strong>function</strong> is a reusable block of code that performs a specific task.
+
+Instead of writing the same code again and again, we write it once inside a function
+
+and call it whenever needed.
+
+</p>
+
+<h3>Why Use Functions?</h3>
+
+<ul>
+
+<li>Reuse code</li>
+
+<li>Reduce repetition</li>
+
+<li>Improve readability</li>
+
+<li>Easy to maintain</li>
+
+<li>Easy to debug</li>
+
+</ul>
+
+<h3>Syntax</h3>
+
+<pre>
+function functionName(){
+
+    // Code Here
+
+}
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+function welcome(){
+
+    console.log("Welcome to JavaScript");
+
+}
+
+welcome();
+</pre>
+
+<div class="output">
+
+<b>Output:</b>
+
+<pre>
+Welcome to JavaScript
+</pre>
+
+</div>
+
+</div>
+
+<!-- Topic 2 -->
+
+<div class="card">
+
+<h2>2. Function Declaration</h2>
+
+<p>
+
+A function declaration creates a function using the <b>function</b> keyword.
+
+After declaring the function, we can call it whenever we need.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+function greet(){
+
+    console.log("Hello");
+
+}
+</pre>
+
+<h3>Calling the Function</h3>
+
+<pre>
+greet();
+</pre>
+
+<h3>Complete Example</h3>
+
+<pre>
+function greet(){
+
+    console.log("Good Morning");
+
+}
+
+greet();
+
+greet();
+
+greet();
+</pre>
+
+<div class="output">
+
+<b>Output:</b>
+
+<pre>
+Good Morning
+Good Morning
+Good Morning
+</pre>
+
+</div>
+
+</div>
+
+<!-- Topic 3 -->
+
+<div class="card">
+
+<h2>3. Function Parameters</h2>
+
+<p>
+
+Parameters are variables written inside the parentheses of a function.
+
+They receive values when the function is called.
+
+</p>
+
+<h3>Syntax</h3>
+
+<pre>
+function functionName(parameter){
+
+}
+</pre>
+
+<h3>Example</h3>
+
+<pre>
+function greet(name){
+
+    console.log("Hello " + name);
+
+}
+
+greet("Anu");
+
+greet("Rahul");
+</pre>
+
+<div class="output">
+
+<b>Output:</b>
+
+<pre>
+Hello Anu
+Hello Rahul
+</pre>
+
+</div>
+
+<h3>Multiple Parameters</h3>
+
+<pre>
+function add(a,b){
+
+    console.log(a+b);
+
+}
+
+add(10,20);
+</pre>
+
+<div class="output">
+
+<b>Output:</b>
+
+<pre>
+30
+</pre>
+
+</div>
+
+</div>
+
+<!-- Topic 4 -->
+
+<div class="card">
+
+<h2>4. Function Arguments</h2>
+
+<p>
+
+Arguments are the actual values passed to a function when it is called.
+
+</p>
+
+<h3>Example</h3>
+
+<pre>
+function multiply(a,b){
+
+    console.log(a*b);
+
+}
+
+multiply(5,4);
+</pre>
+
+<p>
+
+<b>Parameters:</b> a, b
+
+<br>
+
+<b>Arguments:</b> 5, 4
+
+</p>
+
+<div class="output">
+
+<b>Output:</b>
+
+<pre>
+20
+</pre>
+
+</div>
+
+</div>
+
+<!-- Topic 5 -->
+
+<div class="card">
+
+<h2>5. Return Statement</h2>
+
+<p>
+
+The <b>return</b> statement sends a value back from a function.
+
+The returned value can be stored inside a variable or used directly.
+
+</p>
+
+<h3>Example 1</h3>
+
+<pre>
+function square(number){
+
+    return number * number;
+
+}
+
+let result = square(5);
+
+console.log(result);
+</pre>
+
+<div class="output">
+
+<b>Output:</b>
+
+<pre>
+25
+</pre>
+
+</div>
+
+<h3>Example 2</h3>
+
+<pre>
+function fullName(first,last){
+
+    return first + " " + last;
+
+}
+
+console.log(fullName("John","David"));
+</pre>
+
+<div class="output">
+
+<b>Output:</b>
+
+<!-- Topic 6 -->
+
+<div class="card">
+
+<!-- ===========================
+6. Function Expressions
+=========================== -->
+
+<div class="card">
+
+<h2>6. Function Expressions</h2>
+
+<p>A function stored inside a variable is called a Function Expression.</p>
+
+<pre>
+let greet = function(){
+    console.log("Hello Students");
+};
+
+greet();
+</pre>
+
+<div class="output">
+<pre>Hello Students</pre>
+</div>
+
+<pre>
+let add = function(a,b){
+    return a+b;
+};
+
+console.log(add(10,20));
+</pre>
+
+<div class="output">
+<pre>30</pre>
+</div>
+
+</div>
+
+<!-- ===========================
+7. Arrow Functions
+=========================== -->
+
+<div class="card">
+
+<h2>7. Arrow Functions (ES6)</h2>
+
+<p>Arrow functions are a shorter way to write functions.</p>
+
+<pre>
+const greet = () => {
+    console.log("Hello JavaScript");
+};
+
+greet();
+</pre>
+
+<div class="output">
+<pre>Hello JavaScript</pre>
+</div>
+
+<pre>
+const multiply = (a,b) => {
+    return a*b;
+};
+
+console.log(multiply(5,4));
+</pre>
+
+<div class="output">
+<pre>20</pre>
+</div>
+
+<pre>
+const square = num => num*num;
+
+console.log(square(6));
+</pre>
+
+<div class="output">
+<pre>36</pre>
+</div>
+
+</div>
+
+<!-- ===========================
+8. Scope in Functions
+=========================== -->
+
+<div class="card">
+
+<h2>8. Scope in Functions</h2>
+
+<p>Scope decides where a variable can be accessed.</p>
+
+<h3>Global Scope</h3>
+
+<pre>
+let message = "Hello";
+
+function show(){
+    console.log(message);
+}
+
+show();
+</pre>
+
+<div class="output">
+<pre>Hello</pre>
+</div>
+
+<h3>Local Scope</h3>
+
+<pre>
+function demo(){
+    let age = 20;
+    console.log(age);
+}
+
+demo();
+</pre>
+
+<div class="output">
+<pre>20</pre>
+</div>
+
+<pre>
+console.log(age); // Error
+</pre>
+
+</div>
+
+<!-- ===========================
+9. Anonymous Functions
+=========================== -->
+
+<div class="card">
+
+<h2>9. Anonymous Functions</h2>
+
+<p>Functions without a name are called Anonymous Functions.</p>
+
+<pre>
+let msg = function(){
+    console.log("Welcome");
+};
+
+msg();
+</pre>
+
+<div class="output">
+<pre>Welcome</pre>
+</div>
+
+<pre>
+setTimeout(function(){
+    console.log("Hello after 2 seconds");
+},2000);
+</pre>
+
+<div class="output">
+<pre>Runs after 2 seconds</pre>
+</div>
+
+</div>
+
+<!-- ===========================
+10. Practical Examples
+=========================== -->
+
+<div class="card">
+
+<h2>10. Practical Examples of Functions</h2>
+
+<h3>Addition</h3>
+
+<pre>
+function add(a,b){
+    return a+b;
+}
+
+console.log(add(10,5));
+</pre>
+
+<div class="output">
+<pre>15</pre>
+</div>
+
+<h3>Even or Odd</h3>
+
+<pre>
+function check(num){
+    if(num % 2 == 0){
+        console.log("Even");
+    } else {
+        console.log("Odd");
+    }
+}
+
+check(7);
+</pre>
+
+<div class="output">
+<pre>Odd</pre>
+</div>
+
+<h3>Temperature Converter</h3>
+
+<pre>
+function celsiusToFahrenheit(c){
+    return (c * 9/5) + 32;
+}
+
+console.log(celsiusToFahrenheit(30));
+</pre>
+
+<div class="output">
+<pre>86</pre>
+</div>
+
+<h3>Area of Rectangle</h3>
+
+<pre>
+function area(l,w){
+    return l*w;
+}
+
+console.log(area(8,5));
+</pre>
+
+<div class="output">
+<pre>40</pre>
+</div>
+
+<h3>Greeting Function</h3>
+
+<pre>
+function greet(name){
+    console.log("Welcome " + name);
+}
+
+greet("Anu");
+</pre>
+
+<div class="output">
+<pre>Welcome Anu</pre>
+</div>
+
+</div>
